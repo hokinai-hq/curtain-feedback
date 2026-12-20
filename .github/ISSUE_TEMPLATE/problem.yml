@@ -1,0 +1,50 @@
+name: Report a problem
+description: Something in Curtain does not work as it should.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything you write here is public.** Leave out buyers' names, emails and phone numbers, order numbers, payment details, ticket or gate codes, and sign-in links. Say what happened instead; if we need more, we will ask how to reach you.
+  - type: input
+    id: site
+    attributes:
+      label: Your site
+      description: Filled in by the console. Clear it if you would rather not say.
+  - type: input
+    id: version
+    attributes:
+      label: Curtain version
+      description: Filled in by the console. It is also at the foot of your site, after "Powered by Curtain".
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The console page you were on.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and any message on the screen, word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Open …
+        2. Press …
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: dropdown
+    id: impact
+    attributes:
+      label: How much is it in the way?
+      options:
+        - Buyers cannot buy, or the door cannot scan
+        - We can work around it
+        - A small thing

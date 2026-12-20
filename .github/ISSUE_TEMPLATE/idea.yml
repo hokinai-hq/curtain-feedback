@@ -1,0 +1,35 @@
+name: Suggest a feature
+description: Something Curtain could do, or do better.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything you write here is public.** Leave out buyers' names, emails and phone numbers, order numbers, payment details, ticket or gate codes, and sign-in links.
+  - type: input
+    id: site
+    attributes:
+      label: Your site
+      description: Filled in by the console. Clear it if you would rather not say.
+  - type: input
+    id: version
+    attributes:
+      label: Curtain version
+      description: Filled in by the console.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The console page you were on.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Curtain to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you with?
+      description: The job it is for, and how you do it today.
